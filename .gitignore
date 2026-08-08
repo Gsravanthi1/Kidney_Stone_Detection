@@ -1,0 +1,25 @@
+# Dataset
+ML CODE FOR TRAINING THE MODEL/CT_KIDNEY_DATASET/
+
+# Large video
+VIDEO OF APP TESTING/app_testing.mp4
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.tflite
+
+# Environment files
+.env
